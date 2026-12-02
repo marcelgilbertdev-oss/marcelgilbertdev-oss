@@ -207,7 +207,7 @@ those systems produced held up under a Defense Contract Management Agency review
 **Japan** — alternate site lead at MCAS Iwakuni, leading a team of eight on a C-130J
 programme, and built that site's training and qualification tracking from the ground up.
 
-**Oman** — built the Microsoft Project system the Kuwait Air Force F-16 phase-inspection
+**Oman** — built the Microsoft Project system the Royal Air Force of Oman F-16 phase-inspection
 programme was planned and run from: work breakdown, dependencies, resource loading, schedule
 baselines. Also taught F-16 systems to non-native English speakers.
 
